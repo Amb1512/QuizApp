@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top,
+      #151538,
+      #0c0c23 45%,
+      #060612);
+  color: white;
+}
+
+/* layout */
+.bb-root {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* header */
+.bb-logo {
+  font-size: 3rem;
+  font-weight: 700;
+  background: linear-gradient(90deg,#ffb347,#ff6ec7,#a78bfa);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.bb-tag {
+  color: #9aa4ff;
+  margin-top: 6px;
+}
+
+/* titles */
+.section-title {
+  margin: 40px 0 20px;
+  color: #8f96ff;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+}
+
+/* class grid */
+.class-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px,1fr));
+  gap: 18px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.class-card {
+  background: #1a1a3a;
+  border-radius: 16px;
+  padding: 25px;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.class-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(160,160,255,0.35);
+}
+
+.icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* subject grid */
+.subject-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.subject-card {
+  background: #1a1a3a;
+  padding: 16px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.subject-card:hover {
+  background: #24245a;
+}
+
+/* button */
+.start-btn {
+  margin-top: 40px;
+  padding: 16px 40px;
+  border-radius: 40px;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+
+  background: linear-gradient(90deg,#ffb347,#ff6ec7);
+  color: white;
+
+  box-shadow: 0 0 25px rgba(255,150,200,.4);
+}
